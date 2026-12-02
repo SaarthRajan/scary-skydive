@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://bfng5niguoxsg"]
+[gd_scene load_steps=13 format=3 uid="uid://bfng5niguoxsg"]
 
 [ext_resource type="Script" uid="uid://de6q1llywqyfu" path="res://Scripts/menu.gd" id="1_xhh6f"]
 [ext_resource type="Texture2D" uid="uid://dlplnwj7eafpn" path="res://Assets/Menu Screens/menu_0.png" id="2_xhh6f"]
@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://b7fe5o46x4p7y" path="res://Assets/Buttons/About Button/about_0.png" id="9_8ph6h"]
 [ext_resource type="Texture2D" uid="uid://dqfy0et5m1thf" path="res://Assets/Buttons/About Button/about_1.png" id="10_5ti5v"]
 [ext_resource type="Texture2D" uid="uid://cmwh18o2388l" path="res://Assets/Buttons/About Button/about_2.png" id="11_1by5w"]
+[ext_resource type="AudioStream" uid="uid://cylxp00agml1n" path="res://SFX/mouse-click.mp3" id="12_g8i7c"]
 
 [node name="Menu" type="Control"]
 layout_mode = 3
@@ -58,6 +59,10 @@ texture_normal = ExtResource("9_8ph6h")
 texture_pressed = ExtResource("10_5ti5v")
 texture_hover = ExtResource("11_1by5w")
 stretch_mode = 0
+
+[node name="MouseClick" type="AudioStreamPlayer2D" parent="."]
+position = Vector2(25, 114)
+stream = ExtResource("12_g8i7c")
 
 [connection signal="button_up" from="Play Button" to="." method="_on_play_button_button_up"]
 [connection signal="button_up" from="Controls Button" to="." method="_on_controls_button_button_up"]

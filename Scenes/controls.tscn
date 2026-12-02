@@ -1,10 +1,11 @@
-[gd_scene load_steps=6 format=3 uid="uid://8op8sbwnoayi"]
+[gd_scene load_steps=7 format=3 uid="uid://8op8sbwnoayi"]
 
 [ext_resource type="Texture2D" uid="uid://oll6cbf28j0k" path="res://Assets/Menu Screens/menu_1.png" id="1_8qavf"]
 [ext_resource type="Script" uid="uid://7xt2eacjh3hk" path="res://Scripts/controls.gd" id="1_q6vtx"]
 [ext_resource type="Texture2D" uid="uid://1kt8y8hrm07b" path="res://Assets/Buttons/Exit Button/exit_0.png" id="2_m0n3a"]
 [ext_resource type="Texture2D" uid="uid://cknvjrqgnowdj" path="res://Assets/Buttons/Exit Button/exit_1.png" id="3_q6vtx"]
 [ext_resource type="Texture2D" uid="uid://bh0fyl07sfsp4" path="res://Assets/Buttons/Exit Button/exit_2.png" id="4_k4nhr"]
+[ext_resource type="AudioStream" uid="uid://cylxp00agml1n" path="res://SFX/mouse-click.mp3" id="6_k4nhr"]
 
 [node name="Controls" type="Control"]
 layout_mode = 3
@@ -30,5 +31,9 @@ texture_normal = ExtResource("2_m0n3a")
 texture_pressed = ExtResource("3_q6vtx")
 texture_hover = ExtResource("4_k4nhr")
 stretch_mode = 0
+
+[node name="MouseClick" type="AudioStreamPlayer2D" parent="."]
+position = Vector2(25, 114)
+stream = ExtResource("6_k4nhr")
 
 [connection signal="button_up" from="Exit Button" to="." method="_on_exit_button_button_up"]
