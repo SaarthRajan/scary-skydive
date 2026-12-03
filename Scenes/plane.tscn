@@ -1,0 +1,57 @@
+[gd_scene load_steps=8 format=3 uid="uid://dxv5qr5ua8lsx"]
+
+[ext_resource type="Texture2D" uid="uid://bnphuyob0ma5i" path="res://Assets/Spritesheets/Plane.png" id="1_6ebbn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ly0hq"]
+atlas = ExtResource("1_6ebbn")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m0sdt"]
+atlas = ExtResource("1_6ebbn")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7e1cs"]
+atlas = ExtResource("1_6ebbn")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b1bhf"]
+atlas = ExtResource("1_6ebbn")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_um8y7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ly0hq")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m0sdt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7e1cs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b1bhf")
+}],
+"loop": false,
+"name": &"door open",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qxauk"]
+size = Vector2(27, 13.5)
+
+[node name="Plane" type="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_um8y7")
+animation = &"door open"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, -1.75)
+shape = SubResource("RectangleShape2D_qxauk")
