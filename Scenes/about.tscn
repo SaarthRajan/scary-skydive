@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://f5t512440c8f"]
+[gd_scene load_steps=8 format=3 uid="uid://f5t512440c8f"]
 
 [ext_resource type="Texture2D" uid="uid://dev0kwi8a4pes" path="res://Assets/Menu Screens/menu_2.png" id="1_m6yjq"]
 [ext_resource type="Script" uid="uid://dewfdlkjvpe31" path="res://Scripts/about.gd" id="1_mi8yn"]
@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://cknvjrqgnowdj" path="res://Assets/Buttons/Exit Button/exit_1.png" id="3_xifaj"]
 [ext_resource type="Texture2D" uid="uid://bh0fyl07sfsp4" path="res://Assets/Buttons/Exit Button/exit_2.png" id="4_f6w75"]
 [ext_resource type="AudioStream" uid="uid://cylxp00agml1n" path="res://SFX/mouse-click.mp3" id="6_xifaj"]
+[ext_resource type="FontFile" uid="uid://cdb7unqfs6inl" path="res://Assets/Fonts/m3x6.ttf" id="7_f6w75"]
 
 [node name="About" type="Control"]
 layout_mode = 3
@@ -41,5 +42,100 @@ offset_left = 18.0
 offset_top = 97.0
 offset_right = 625.0
 offset_bottom = 345.0
+theme_override_colors/default_color = Color(0.09411765, 0.11372549, 0.101960786, 1)
+theme_override_fonts/normal_font = ExtResource("7_f6w75")
+theme_override_fonts/bold_font = ExtResource("7_f6w75")
+bbcode_enabled = true
+text = "[font_size=24]Official Submission to 3x3x3 Game Jam[/font_size]
+
+[font_size=36][b]Rules[/b][/font_size]
+[font_size=24]You’re a skydiver, but the skies are busy!
+- You get 10, 20 or 30 points by going through Clouds. 
+- Avoid hitting planes, trust me it's not a good feeling. 
+- Avoid hitting birds. Or attack them to get 50 points if you’re feeling devious. 
+- To attack a bird successfully, you must be above the bird and have a full attack meter. 
+- If you attack a cloud, you get 0 points as it dissipates. 
+- You can try attacking a plane, but it doesn’t end well hehe. 
+- Remember each attack lasts 1 second and has a 3 second cooldown.
+- Goodluck! 
+[/font_size]
+[font_size=36][b]3 themes:[/b][/font_size]
+[font_size=24]
+1. Asymmetrical Art: All Art Assets are Asymmetrical. 
+2. Only One Life: The player gets only one life. 
+3. Rule of Three: The number 3 is repeated throughout the game.
+[/font_size]
+[font_size=32][b]The Rule of Three[/b][/font_size]
+[font_size=24]
+1. There are 3 types of obstacles: Clouds, Planes, and Birds. 
+2. Each sprite has exactly 3 frames/costumes. 
+3. The game uses exactly 3 hex colours including the cursor.
+4. Each Button has 3 modes: default, pressed and hovered.
+5. The cooldown for attack is exactly 3 seconds.
+[/font_size]
+[font_size=36][b]Attribution[/b][/font_size]
+[font_size=24]
+[b]Music Attribution[/b]
+1. Music by Viacheslav Starostin (https://pixabay.com/users/viacheslavstarostin-50153119/​) from Pixabay (https://pixabay.com/)
+
+[b]Sound Effects Attribution[/b]
+1. Sound Effect by Matthew Vakalyuk (https://pixabay.com/users/matthewvakaliuk73627-48347364​) from Pixabay (https://pixabay.com/sound-effects/)​
+2. Sound Effect by Aman Kumar (https://pixabay.com/users/tanweraman-29554143​) from Pixabay (https://pixabay.com/sound-effects/)​
+3. Sound Effect by Otto (https://pixabay.com/users/voicebosch-30143949​) from Pixabay (https://pixabay.com/sound-effects/)​
+4. Sound Effect by DRAGON-STUDIO (https://pixabay.com/users/dragon-studio-38165424​) from Pixabay (https://pixabay.com/sound-effects/)​
+
+[b]Font Attribution[/b]
+1. Font used for itch page: SilkScreen (https://fonts.google.com/specimen/Silkscreen)
+2. Font used for score and highscore: m3x6 (https://managore.itch.io/m3x6) by Daniel Linssen
+
+[b]Colour Palette Attribution[/b]
+1. https://lospec.com/palette-list/tinylittlegirl
+    a. #d3e4d3
+    b. #7c8477
+    c. #181d1a
+[/font_size]
+[font_size=36][b]Resources Used[/b][/font_size]
+[font_size=24]
+- Godot Game Engine
+- Piskel
+- Pixabay
+- Lospec
+- itch.io
+[/font_size]
+
+[font_size=36]
+License
+[/font_size]
+[font_size=24]
+Source Code: Licensed under the MIT License.
+Original Pixel Art: CC BY 4.0.
+Third-Party Audio & Fonts: Excluded from the MIT License above and governed by their respective licenses (Pixabay Content License for audio, SIL OFL for Silkscreen, and Daniel Linssen's attribution terms for m3x6). (Note: Raw audio files are .gitignored in this repository to comply with Pixabay's redistribution terms.)
+[/font_size]
+
+[font_size=36]
+MIT License
+[/font_size]
+
+[font_size=24]
+Copyright (c) 2026 Saarth Rajan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the \"Software\"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+[/font_size]"
 
 [connection signal="button_up" from="Exit Button" to="." method="_on_exit_button_button_up"]
