@@ -1,6 +1,12 @@
 extends CanvasLayer
 
-func _process(delta: float) -> void:
+# -----------------
+# HUD Score Updater
+# -----------------
+
+func _process(_delta: float) -> void:
+	
+	# pad zero adds 0s to the front of the score
 	$ScoreValue.text = str(Global.score).pad_zeros(6)
 	$HighScoreValue.text = str(Global.high_score).pad_zeros(6)
 

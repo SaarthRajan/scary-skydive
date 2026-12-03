@@ -26,7 +26,7 @@ var scroll_speed: float = BASE_SCROLL_SPEED
 # --------------
 # Global Signals
 # --------------
-signal attack_started
+signal attack_started # used by player and hud
 
 # -----------
 # Score Logic
