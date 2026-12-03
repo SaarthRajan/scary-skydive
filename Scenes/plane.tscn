@@ -1,6 +1,8 @@
-[gd_scene load_steps=8 format=3 uid="uid://dxv5qr5ua8lsx"]
+[gd_scene load_steps=11 format=3 uid="uid://dxv5qr5ua8lsx"]
 
 [ext_resource type="Texture2D" uid="uid://bnphuyob0ma5i" path="res://Assets/Spritesheets/Plane.png" id="1_6ebbn"]
+[ext_resource type="Script" uid="uid://b2c83vprq7lor" path="res://Scripts/plane.gd" id="1_ly0hq"]
+[ext_resource type="AudioStream" uid="uid://dca1mkh1njbvl" path="res://SFX/plane.mp3" id="3_m0sdt"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ly0hq"]
 atlas = ExtResource("1_6ebbn")
@@ -44,14 +46,27 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qxauk"]
-size = Vector2(27, 13.5)
+size = Vector2(22.400002, 7)
 
-[node name="Plane" type="CharacterBody2D"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ly0hq"]
+size = Vector2(3.3999984, 6.4000015)
+
+[node name="Plane" type="Area2D" groups=["plane"]]
+scale = Vector2(5, 5)
+script = ExtResource("1_ly0hq")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_um8y7")
-animation = &"door open"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-0.5, -1.75)
+position = Vector2(0.9999998, 1.4999992)
+scale = Vector2(0.99999976, 0.99999976)
 shape = SubResource("RectangleShape2D_qxauk")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(-8.299998, -4.7999988)
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_ly0hq")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_m0sdt")

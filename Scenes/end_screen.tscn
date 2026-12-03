@@ -99,5 +99,17 @@ stretch_mode = 0
 position = Vector2(25, 114)
 stream = ExtResource("6_fi2y0")
 
+[node name="Score2" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 176.0
+offset_top = 10.0
+offset_right = 362.0
+offset_bottom = 50.0
+scale = Vector2(2, 1.9999988)
+theme_override_colors/default_color = Color(0.09411765, 0.11372549, 0.101960786, 1)
+theme_override_fonts/normal_font = ExtResource("1_gdxnu")
+theme_override_font_sizes/normal_font_size = 32
+text = "THANKS FOR PLAYING!"
+
 [connection signal="button_up" from="HomeButton" to="." method="_on_home_button_button_up"]
 [connection signal="button_up" from="Retry" to="." method="_on_retry_button_up"]

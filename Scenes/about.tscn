@@ -35,4 +35,11 @@ stretch_mode = 0
 [node name="MouseClick" type="AudioStreamPlayer2D" parent="."]
 stream = ExtResource("6_xifaj")
 
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 97.0
+offset_right = 625.0
+offset_bottom = 345.0
+
 [connection signal="button_up" from="Exit Button" to="." method="_on_exit_button_button_up"]

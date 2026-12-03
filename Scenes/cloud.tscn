@@ -1,6 +1,8 @@
-[gd_scene load_steps=7 format=3 uid="uid://b8f18oiumv0yk"]
+[gd_scene load_steps=9 format=3 uid="uid://b8f18oiumv0yk"]
 
+[ext_resource type="Script" uid="uid://pamvmmt3mga8" path="res://Scripts/cloud.gd" id="1_8hs1w"]
 [ext_resource type="Texture2D" uid="uid://csgl4sbvnsk1i" path="res://Assets/Spritesheets/Cloud.png" id="1_sm7h7"]
+[ext_resource type="AudioStream" uid="uid://e1ccm8ufxtt5" path="res://SFX/whoosh.mp3" id="3_u17if"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8hs1w"]
 atlas = ExtResource("1_sm7h7")
@@ -44,7 +46,9 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lgnxl"]
 size = Vector2(26, 14)
 
-[node name="Cloud" type="Area2D"]
+[node name="Cloud" type="Area2D" groups=["cloud"]]
+scale = Vector2(3, 3)
+script = ExtResource("1_8hs1w")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_pdgc3")
@@ -52,3 +56,6 @@ animation = &"3"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("RectangleShape2D_lgnxl")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_u17if")

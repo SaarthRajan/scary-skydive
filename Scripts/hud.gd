@@ -13,11 +13,22 @@ func _process(_delta: float) -> void:
 func _ready() -> void:
 	$AttackBar.value = 100.0 # init
 	Global.attack_started.connect(_on_attack_started)
+	Global.bonus_scored.connect(_on_bonus_scored)
 
 func _on_attack_started() -> void:
 	# this func is private as it is only for the hud attack display
 	
 	# tween is used to smoothly animate the attack bar
-	var tween = create_tween()
+	var tween: Tween = create_tween()
 	tween.tween_property($AttackBar, "value", 0, Global.ATTACK_DURATION)
 	tween.tween_property($AttackBar, "value", 100, Global.ATTACK_COOLDOWN)
+
+func _on_bonus_scored(points: int) -> void:
+	$BonusPoints.text = " +%d" % points
+	
+	# modulate alpha is transparency
+	$BonusPoints.modulate.a = 1.0
+	$BonusPoints.visible = true
+	
+	# transitions from visible to invisible in 1 second
+	create_tween().tween_property($BonusPoints, "modulate:a", 0.0, 1)

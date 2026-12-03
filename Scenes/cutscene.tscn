@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://ccrnmk2vmth0g"]
+[gd_scene load_steps=10 format=3 uid="uid://ccrnmk2vmth0g"]
 
 [ext_resource type="PackedScene" uid="uid://dxv5qr5ua8lsx" path="res://Scenes/plane.tscn" id="1_7n648"]
 [ext_resource type="Script" uid="uid://5etj0l0wie75" path="res://Scripts/cutscene.gd" id="1_vlwh7"]
@@ -7,81 +7,6 @@
 [ext_resource type="AudioStream" uid="uid://dca1mkh1njbvl" path="res://SFX/plane.mp3" id="4_20k8y"]
 [ext_resource type="AudioStream" uid="uid://kjleco5emos1" path="res://SFX/door.mp3" id="5_k6rhx"]
 [ext_resource type="AudioStream" uid="uid://k17d4qk157kc" path="res://SFX/falling.mp3" id="6_0hfk5"]
-
-[sub_resource type="Animation" id="Animation_jd5kf"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Plane:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(-133.99997, 127)]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("Plane/AnimatedSprite2D:frame")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [0]
-}
-tracks/2/type = "value"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("Plane/AnimatedSprite2D:animation")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [&"default"]
-}
-tracks/3/type = "value"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("Player:visible")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [false]
-}
-tracks/4/type = "value"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("Player:position")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(250, 153)]
-}
-tracks/5/type = "value"
-tracks/5/imported = false
-tracks/5/enabled = true
-tracks/5/path = NodePath("Player/AnimatedSprite2D:animation")
-tracks/5/interp = 1
-tracks/5/loop_wrap = true
-tracks/5/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [&"attack"]
-}
 
 [sub_resource type="Animation" id="Animation_vlwh7"]
 resource_name = "plane"
@@ -184,7 +109,6 @@ tracks/6/use_blend = true
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_iy4n7"]
 _data = {
-&"RESET": SubResource("Animation_jd5kf"),
 &"plane": SubResource("Animation_vlwh7")
 }
 
@@ -203,9 +127,7 @@ centered = false
 [node name="Plane" parent="." instance=ExtResource("1_7n648")]
 position = Vector2(-133.99997, 127)
 scale = Vector2(10, 10)
-
-[node name="AnimatedSprite2D" parent="Plane" index="0"]
-animation = &"default"
+script = null
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
@@ -214,7 +136,7 @@ libraries = {
 
 [node name="Player" parent="." instance=ExtResource("3_jd5kf")]
 visible = false
-position = Vector2(250, 153)
+position = Vector2(250, 200)
 scale = Vector2(3, 3)
 script = null
 
