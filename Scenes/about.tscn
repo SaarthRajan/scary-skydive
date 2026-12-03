@@ -33,7 +33,6 @@ texture_hover = ExtResource("4_f6w75")
 stretch_mode = 0
 
 [node name="MouseClick" type="AudioStreamPlayer2D" parent="."]
-position = Vector2(25, 114)
 stream = ExtResource("6_xifaj")
 
 [connection signal="button_up" from="Exit Button" to="." method="_on_exit_button_button_up"]

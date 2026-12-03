@@ -1,5 +1,9 @@
 extends Node2D
 
+# -----------------
+# Starting Cutscene
+# -----------------
+
 func _ready() -> void:
 	$AnimationPlayer.play("plane")
 	await $AnimationPlayer.animation_finished

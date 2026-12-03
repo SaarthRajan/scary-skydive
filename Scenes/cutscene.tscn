@@ -1,7 +1,8 @@
-[gd_scene load_steps=7 format=3 uid="uid://ccrnmk2vmth0g"]
+[gd_scene load_steps=8 format=3 uid="uid://ccrnmk2vmth0g"]
 
 [ext_resource type="PackedScene" uid="uid://dxv5qr5ua8lsx" path="res://Scenes/plane.tscn" id="1_7n648"]
 [ext_resource type="Script" uid="uid://5etj0l0wie75" path="res://Scripts/cutscene.gd" id="1_vlwh7"]
+[ext_resource type="Texture2D" uid="uid://c0pjbnx0rok1v" path="res://Assets/Background/Parallax BG.png" id="2_iy4n7"]
 [ext_resource type="PackedScene" uid="uid://b2hwr8jt5pf7b" path="res://Scenes/player.tscn" id="3_jd5kf"]
 
 [sub_resource type="Animation" id="Animation_vlwh7"]
@@ -168,6 +169,10 @@ script = ExtResource("1_vlwh7")
 offset_right = 640.0
 offset_bottom = 360.0
 color = Color(0.4862745, 0.5176471, 0.46666667, 1)
+
+[node name="Clouds" type="Sprite2D" parent="."]
+texture = ExtResource("2_iy4n7")
+centered = false
 
 [node name="Plane" parent="." instance=ExtResource("1_7n648")]
 position = Vector2(-133.99997, 127)

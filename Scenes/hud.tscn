@@ -1,0 +1,82 @@
+[gd_scene load_steps=5 format=3 uid="uid://mtqf23rc5ive"]
+
+[ext_resource type="FontFile" uid="uid://cdb7unqfs6inl" path="res://Assets/Fonts/m3x6.ttf" id="1_e0onf"]
+[ext_resource type="Script" uid="uid://brvn7gcrci1pi" path="res://Scripts/hud.gd" id="1_fccik"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fccik"]
+bg_color = Color(0.09411765, 0.11372549, 0.101960786, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.09411765, 0.11372549, 0.101960786, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bjfho"]
+bg_color = Color(0.827451, 0.89411765, 0.827451, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.09411765, 0.11372549, 0.101960786, 1)
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_fccik")
+
+[node name="Score" type="RichTextLabel" parent="."]
+offset_left = 21.0
+offset_top = 13.0
+offset_right = 85.0
+offset_bottom = 53.0
+theme_override_colors/default_color = Color(0.827451, 0.89411765, 0.827451, 1)
+theme_override_fonts/normal_font = ExtResource("1_e0onf")
+theme_override_font_sizes/normal_font_size = 32
+text = "SCORE"
+
+[node name="ScoreValue" type="RichTextLabel" parent="."]
+offset_left = 21.0
+offset_top = 36.0
+offset_right = 85.0
+offset_bottom = 76.0
+theme_override_colors/default_color = Color(0.827451, 0.89411765, 0.827451, 1)
+theme_override_fonts/normal_font = ExtResource("1_e0onf")
+theme_override_font_sizes/normal_font_size = 32
+text = "000000"
+
+[node name="Highscore" type="RichTextLabel" parent="."]
+offset_left = 540.0
+offset_top = 13.0
+offset_right = 630.0
+offset_bottom = 53.0
+theme_override_colors/default_color = Color(0.827451, 0.89411765, 0.827451, 1)
+theme_override_fonts/normal_font = ExtResource("1_e0onf")
+theme_override_font_sizes/normal_font_size = 32
+text = "HIGHSCORE"
+
+[node name="HighScoreValue" type="RichTextLabel" parent="."]
+offset_left = 563.0
+offset_top = 36.0
+offset_right = 627.0
+offset_bottom = 76.0
+theme_override_colors/default_color = Color(0.827451, 0.89411765, 0.827451, 1)
+theme_override_fonts/normal_font = ExtResource("1_e0onf")
+theme_override_font_sizes/normal_font_size = 32
+text = "000000"
+
+[node name="Attack" type="RichTextLabel" parent="."]
+offset_left = 302.0
+offset_top = 13.0
+offset_right = 366.0
+offset_bottom = 53.0
+theme_override_colors/default_color = Color(0.827451, 0.89411765, 0.827451, 1)
+theme_override_fonts/normal_font = ExtResource("1_e0onf")
+theme_override_font_sizes/normal_font_size = 32
+text = "ATTACK"
+
+[node name="AttackBar" type="ProgressBar" parent="."]
+offset_left = 287.0
+offset_top = 43.0
+offset_right = 362.0
+offset_bottom = 62.0
+theme_override_styles/background = SubResource("StyleBoxFlat_fccik")
+theme_override_styles/fill = SubResource("StyleBoxFlat_bjfho")
+show_percentage = false
