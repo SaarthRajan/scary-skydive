@@ -68,4 +68,5 @@ func attack() -> void:
 	can_attack = true
 
 func _ready() -> void:
+	
 	pass

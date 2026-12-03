@@ -51,8 +51,11 @@ metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_fkybt")
-animation = &"left"
+animation = &"right"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(-0.5, -6.5)
 shape = SubResource("RectangleShape2D_v0iea")
+
+[node name="AttackRayCast" type="RayCast2D" parent="."]
+target_position = Vector2(0, 15)
