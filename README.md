@@ -62,3 +62,12 @@ c. #181d1a
 * **Source Code:** Licensed under the [MIT License](LICENSE).
 * **Original Pixel Art:** [CC BY 4.0](https://creativecommons.org).
 * **Third-Party Audio & Fonts:** Excluded from the MIT License above and governed by their respective licenses (Pixabay Content License for audio, SIL OFL for Silkscreen, and Daniel Linssen's attribution terms for `m3x6`). *(Note: Raw audio files are `.gitignore`d in this repository to comply with Pixabay's redistribution terms.)*
+
+## Screenshots
+![ss-1](Screenshots/ss-1.png)
+![ss-2](Screenshots/ss-2.png)
+![ss-3](Screenshots/ss-3.png)
+![ss-4](Screenshots/ss-4.png)
+![ss-5](Screenshots/ss-5.png)
+![ss-6](Screenshots/ss-6.png)
+![ss-7](Screenshots/ss-7.png)
