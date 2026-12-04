@@ -49,13 +49,13 @@ bbcode_enabled = true
 text = "[font_size=24]Official Submission to 3x3x3 Game Jam[/font_size]
 
 [font_size=36][b]Rules[/b][/font_size]
-[font_size=24]You’re a skydiver, but the skies are busy!
+[font_size=24]You're a skydiver, but the skies are busy!
 - You get 10, 20 or 30 points by going through Clouds. 
 - Avoid hitting planes, trust me it's not a good feeling. 
-- Avoid hitting birds. Or attack them to get 50 points if you’re feeling devious. 
+- Avoid hitting birds. Or attack them to get 50 points if you're feeling devious. 
 - To attack a bird successfully, you must be above the bird and have a full attack meter. 
 - If you attack a cloud, you get 0 points as it dissipates. 
-- You can try attacking a plane, but it doesn’t end well hehe. 
+- You can try attacking a plane, but it doesn't end well hehe. 
 - Remember each attack lasts 1 second and has a 3 second cooldown.
 - Goodluck! 
 [/font_size]
