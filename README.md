@@ -35,11 +35,11 @@ You’re a skydiver, but the skies are busy!
 3. Rule of Three: The number 3 is repeated throughout the game. 
 
 ### The Rule of Three
-- There are 3 types of obstacles: Clouds, Planes, and Birds. 
-- Each sprite has exactly 3 frames/costumes. 
-- The game uses exactly 3 hex colours including the cursor. 
-- Each Button has 3 modes: default, pressed and hovered. 
-- The cooldown for attack is exactly 3 seconds. 
+1. There are 3 types of obstacles: Clouds, Planes, and Birds.
+2. Each sprite has exactly 3 frames/costumes.
+3. The game uses exactly 3 hex colours: #d3e4d3, #7c8477, #181d1a.
+4. Each Button has 3 modes: default, pressed and hovered.
+5. The cooldown for attack is exactly 3 seconds. 
 
 ## Attribution
 
