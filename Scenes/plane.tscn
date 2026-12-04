@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bnphuyob0ma5i" path="res://Assets/Spritesheets/Plane.png" id="1_6ebbn"]
 [ext_resource type="Script" uid="uid://b2c83vprq7lor" path="res://Scripts/plane.gd" id="1_ly0hq"]
-[ext_resource type="AudioStream" uid="uid://dca1mkh1njbvl" path="res://SFX/plane.mp3" id="3_m0sdt"]
+[ext_resource type="AudioStream" uid="uid://dfgrvvyk61lef" path="res://SFX/plane.wav" id="3_m0sdt"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ly0hq"]
 atlas = ExtResource("1_6ebbn")

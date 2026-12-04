@@ -39,8 +39,7 @@ You’re a skydiver, but the skies are busy!
 ### Sound Effects Attribution
 1. Sound Effect by Matthew Vakalyuk (https://pixabay.com/users/matthewvakaliuk73627-48347364) from Pixabay (https://pixabay.com/sound-effects/)
 2. Sound Effect by Aman Kumar (https://pixabay.com/users/tanweraman-29554143) from Pixabay (https://pixabay.com/sound-effects/)
-3. Sound Effect by Otto (https://pixabay.com/users/voicebosch-30143949) from Pixabay (https://pixabay.com/sound-effects/)
-4. Sound Effect by DRAGON-STUDIO (https://pixabay.com/users/dragon-studio-38165424) from Pixabay (https://pixabay.com/sound-effects/)
+3. Sound Effect by DRAGON-STUDIO (https://pixabay.com/users/dragon-studio-38165424) from Pixabay (https://pixabay.com/sound-effects/)
 
 ## Font Attribution
 1. Font used for itch page: [Silkscreen](https://fonts.google.com/specimen/Silkscreen) (SIL Open Font License)

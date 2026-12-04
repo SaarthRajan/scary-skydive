@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://1kt8y8hrm07b" path="res://Assets/Buttons/Exit Button/exit_0.png" id="2_mi8yn"]
 [ext_resource type="Texture2D" uid="uid://cknvjrqgnowdj" path="res://Assets/Buttons/Exit Button/exit_1.png" id="3_xifaj"]
 [ext_resource type="Texture2D" uid="uid://bh0fyl07sfsp4" path="res://Assets/Buttons/Exit Button/exit_2.png" id="4_f6w75"]
-[ext_resource type="AudioStream" uid="uid://cylxp00agml1n" path="res://SFX/mouse-click.mp3" id="6_xifaj"]
+[ext_resource type="AudioStream" uid="uid://dv777o3wbvl7l" path="res://SFX/mouse-click.wav" id="6_f6w75"]
 [ext_resource type="FontFile" uid="uid://cdb7unqfs6inl" path="res://Assets/Fonts/m3x6.ttf" id="7_f6w75"]
 
 [node name="About" type="Control"]
@@ -34,7 +34,7 @@ texture_hover = ExtResource("4_f6w75")
 stretch_mode = 0
 
 [node name="MouseClick" type="AudioStreamPlayer2D" parent="."]
-stream = ExtResource("6_xifaj")
+stream = ExtResource("6_f6w75")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="."]
 layout_mode = 0
@@ -81,8 +81,7 @@ text = "[font_size=24]Official Submission to 3x3x3 Game Jam[/font_size]
 [b]Sound Effects Attribution[/b]
 1. Sound Effect by Matthew Vakalyuk (https://pixabay.com/users/matthewvakaliuk73627-48347364​) from Pixabay (https://pixabay.com/sound-effects/)​
 2. Sound Effect by Aman Kumar (https://pixabay.com/users/tanweraman-29554143​) from Pixabay (https://pixabay.com/sound-effects/)​
-3. Sound Effect by Otto (https://pixabay.com/users/voicebosch-30143949​) from Pixabay (https://pixabay.com/sound-effects/)​
-4. Sound Effect by DRAGON-STUDIO (https://pixabay.com/users/dragon-studio-38165424​) from Pixabay (https://pixabay.com/sound-effects/)​
+3. Sound Effect by DRAGON-STUDIO (https://pixabay.com/users/dragon-studio-38165424​) from Pixabay (https://pixabay.com/sound-effects/)​
 
 [b]Font Attribution[/b]
 1. Font used for itch page: SilkScreen (https://fonts.google.com/specimen/Silkscreen)

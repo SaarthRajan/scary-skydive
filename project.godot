@@ -13,6 +13,10 @@ config_version=5
 config/name="Scary SkyDive"
 run/main_scene="uid://bfng5niguoxsg"
 config/features=PackedStringArray("4.5", "GL Compatibility")
+boot_splash/bg_color=Color(0.09411765, 0.11372549, 0.101960786, 1)
+boot_splash/fullsize=false
+boot_splash/use_filter=false
+boot_splash/image="uid://owe6xidrvauy"
 config/icon="res://icon.svg"
 
 [autoload]

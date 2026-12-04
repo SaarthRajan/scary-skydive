@@ -1,12 +1,11 @@
-[gd_scene load_steps=10 format=3 uid="uid://ccrnmk2vmth0g"]
+[gd_scene load_steps=9 format=3 uid="uid://ccrnmk2vmth0g"]
 
 [ext_resource type="PackedScene" uid="uid://dxv5qr5ua8lsx" path="res://Scenes/plane.tscn" id="1_7n648"]
 [ext_resource type="Script" uid="uid://5etj0l0wie75" path="res://Scripts/cutscene.gd" id="1_vlwh7"]
 [ext_resource type="Texture2D" uid="uid://c0pjbnx0rok1v" path="res://Assets/Background/Parallax BG.png" id="2_iy4n7"]
 [ext_resource type="PackedScene" uid="uid://b2hwr8jt5pf7b" path="res://Scenes/player.tscn" id="3_jd5kf"]
-[ext_resource type="AudioStream" uid="uid://dca1mkh1njbvl" path="res://SFX/plane.mp3" id="4_20k8y"]
-[ext_resource type="AudioStream" uid="uid://kjleco5emos1" path="res://SFX/door.mp3" id="5_k6rhx"]
-[ext_resource type="AudioStream" uid="uid://k17d4qk157kc" path="res://SFX/falling.mp3" id="6_0hfk5"]
+[ext_resource type="AudioStream" uid="uid://dfgrvvyk61lef" path="res://SFX/plane.wav" id="4_20k8y"]
+[ext_resource type="AudioStream" uid="uid://b4dk2ybvjq3fw" path="res://SFX/door.wav" id="5_k6rhx"]
 
 [sub_resource type="Animation" id="Animation_vlwh7"]
 resource_name = "plane"
@@ -98,12 +97,8 @@ tracks/6/keys = {
 "end_offset": 0.0,
 "start_offset": 0.0,
 "stream": ExtResource("5_k6rhx")
-}, {
-"end_offset": 21.276117,
-"start_offset": 0.57721967,
-"stream": ExtResource("6_0hfk5")
 }],
-"times": PackedFloat32Array(0, 2.5333333, 3.7)
+"times": PackedFloat32Array(0, 2.5333333)
 }
 tracks/6/use_blend = true
 
@@ -139,9 +134,6 @@ visible = false
 position = Vector2(250, 200)
 scale = Vector2(3, 3)
 script = null
-
-[node name="AnimatedSprite2D" parent="Player" index="0"]
-animation = &"attack"
 
 [node name="SFXPlayer" type="AudioStreamPlayer2D" parent="."]
 

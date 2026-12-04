@@ -5,9 +5,9 @@
 [ext_resource type="Texture2D" uid="uid://di10b1kovjgfy" path="res://Assets/Buttons/Home Button/home_0.png" id="2_8yanq"]
 [ext_resource type="Texture2D" uid="uid://di5gjhf0c1gps" path="res://Assets/Buttons/Home Button/home_1.png" id="3_fi2y0"]
 [ext_resource type="Texture2D" uid="uid://c65nkn80empbg" path="res://Assets/Buttons/Home Button/home_2.png" id="4_em7vc"]
-[ext_resource type="AudioStream" uid="uid://cylxp00agml1n" path="res://SFX/mouse-click.mp3" id="6_fi2y0"]
 [ext_resource type="Texture2D" uid="uid://cwxdaddi34w52" path="res://Assets/Buttons/Retry Button/retry_0.png" id="7_wqrt5"]
 [ext_resource type="Texture2D" uid="uid://mtj1f3fnxglx" path="res://Assets/Buttons/Retry Button/retry_1.png" id="8_p36t0"]
+[ext_resource type="AudioStream" uid="uid://dv777o3wbvl7l" path="res://SFX/mouse-click.wav" id="9_wqrt5"]
 [ext_resource type="Texture2D" uid="uid://dkq4fnd34c77o" path="res://Assets/Buttons/Retry Button/retry_2.png" id="9_xhupi"]
 
 [node name="End Screen" type="Control"]
@@ -97,7 +97,7 @@ stretch_mode = 0
 
 [node name="MouseClick" type="AudioStreamPlayer2D" parent="."]
 position = Vector2(25, 114)
-stream = ExtResource("6_fi2y0")
+stream = ExtResource("9_wqrt5")
 
 [node name="Score2" type="RichTextLabel" parent="."]
 layout_mode = 0

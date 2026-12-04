@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://2k0y68e5p2fw" path="res://Scripts/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://mgeyqh5doke8" path="res://Assets/Spritesheets/Skydiver.png" id="1_v0iea"]
-[ext_resource type="AudioStream" uid="uid://b0evgxwfrmb5k" path="res://SFX/sword.mp3" id="3_6t5aa"]
+[ext_resource type="AudioStream" uid="uid://b5duetm8bajww" path="res://SFX/sword.wav" id="3_6t5aa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cvnsp"]
 atlas = ExtResource("1_v0iea")

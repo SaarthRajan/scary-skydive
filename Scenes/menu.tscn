@@ -11,7 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://b7fe5o46x4p7y" path="res://Assets/Buttons/About Button/about_0.png" id="9_8ph6h"]
 [ext_resource type="Texture2D" uid="uid://dqfy0et5m1thf" path="res://Assets/Buttons/About Button/about_1.png" id="10_5ti5v"]
 [ext_resource type="Texture2D" uid="uid://cmwh18o2388l" path="res://Assets/Buttons/About Button/about_2.png" id="11_1by5w"]
-[ext_resource type="AudioStream" uid="uid://cylxp00agml1n" path="res://SFX/mouse-click.mp3" id="12_g8i7c"]
+[ext_resource type="AudioStream" uid="uid://dv777o3wbvl7l" path="res://SFX/mouse-click.wav" id="12_8ph6h"]
 [ext_resource type="Texture2D" uid="uid://bnphuyob0ma5i" path="res://Assets/Spritesheets/Plane.png" id="13_8ph6h"]
 [ext_resource type="Texture2D" uid="uid://mgeyqh5doke8" path="res://Assets/Spritesheets/Skydiver.png" id="14_5ti5v"]
 
@@ -64,7 +64,7 @@ stretch_mode = 0
 
 [node name="MouseClick" type="AudioStreamPlayer2D" parent="."]
 position = Vector2(25, 114)
-stream = ExtResource("12_g8i7c")
+stream = ExtResource("12_8ph6h")
 
 [node name="Plane" type="Sprite2D" parent="."]
 position = Vector2(534, 146)
