@@ -1,6 +1,16 @@
-# SCARY SKYDIVE
+<div align="center">
+  
+![Icon](Assets/Icons/icon512x512.png)
 
-**Official Submission to 3x3x3 Game Jam**
+
+```
+Official Submission to 3x3x3 Game Jam
+```
+
+</div>
+
+
+
 
 ## Rules
 You’re a skydiver, but the skies are busy!
