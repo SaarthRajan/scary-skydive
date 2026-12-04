@@ -69,7 +69,7 @@ text = "[font_size=24]Official Submission to 3x3x3 Game Jam[/font_size]
 [font_size=24]
 1. There are 3 types of obstacles: Clouds, Planes, and Birds. 
 2. Each sprite has exactly 3 frames/costumes. 
-3. The game uses exactly 3 hex colours including the cursor.
+3. The game uses exactly 3 hex colours: #d3e4d3, #7c8477, #181d1a. 
 4. Each Button has 3 modes: default, pressed and hovered.
 5. The cooldown for attack is exactly 3 seconds.
 [/font_size]
