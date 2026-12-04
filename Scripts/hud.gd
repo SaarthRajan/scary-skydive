@@ -1,8 +1,6 @@
 extends CanvasLayer
 
-# -----------------
-# HUD Score Updater
-# -----------------
+# HUD SCORE UPDATER
 
 func _process(_delta: float) -> void:
 	
@@ -11,7 +9,9 @@ func _process(_delta: float) -> void:
 	$HighScoreValue.text = str(Global.high_score).pad_zeros(6)
 
 func _ready() -> void:
-	$AttackBar.value = 100.0 # init
+	$AttackBar.value = 100.0 # init teh Attack Bar
+	
+	# connect the global signals to functions
 	Global.attack_started.connect(_on_attack_started)
 	Global.bonus_scored.connect(_on_bonus_scored)
 
@@ -26,9 +26,9 @@ func _on_attack_started() -> void:
 func _on_bonus_scored(points: int) -> void:
 	$BonusPoints.text = " +%d" % points
 	
-	# modulate alpha is transparency
+	# modulate alpha is transparency - to show the bonus points
 	$BonusPoints.modulate.a = 1.0
 	$BonusPoints.visible = true
 	
-	# transitions from visible to invisible in 1 second
+	# transitions from visible to invisible in 1 second smoothly
 	create_tween().tween_property($BonusPoints, "modulate:a", 0.0, 1)

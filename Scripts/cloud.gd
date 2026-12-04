@@ -1,8 +1,6 @@
 extends Area2D
 
-# ---------
-# Constants
-# ---------
+# CONSTANTS
 
 # key is animation name, and value is the points associated
 const CLOUD_POINTS: Dictionary = {
@@ -13,24 +11,18 @@ const CLOUD_POINTS: Dictionary = {
 # when the object spawned is freed ie. after it leaves the screen
 const VERTICAL_FREE: int = -64
 
-# ---------
-# Variables
-# ---------
+# VARIABLES
 
 var points: int = 10
 
-# --------------
-# Movement Logic
-# --------------
+# MOVEMENT LOGIC
 
 func _physics_process(delta: float) -> void:
 	position.y -= Global.scroll_speed * delta
 	if position.y < VERTICAL_FREE:
 		queue_free()
 
-# ---------------------
-# Choose cloud randomly
-# ---------------------
+# RANDOMLY CHOOSE CLOUD
 
 func _ready() -> void:
 	var animation: String = CLOUD_POINTS.keys().pick_random()
@@ -38,10 +30,8 @@ func _ready() -> void:
 	$AnimatedSprite2D.play(animation)
 	body_entered.connect(_on_body_entered)
 
-# ----------
-# Add Points
-# ----------
-
+# ADD POINTS 
+# given the player doesnt attack
 func _on_body_entered(body: Node) -> void:
 	if body.is_in_group("player"):
 		visible = false

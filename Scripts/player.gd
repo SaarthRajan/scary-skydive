@@ -1,8 +1,6 @@
 extends CharacterBody2D
 
-# ---------
-# Constants
-# --------- 
+# CONSTANTS
 
 # Physics for the player's movement
 const MAX_SPEED: float = 200.0
@@ -11,17 +9,13 @@ const FRICTION: float = 10.0
 const POSITION_LIMIT_L: float = 32.0
 const POSITION_LIMIT_R: float = 608.0
 
-# ---------
-# Variables
-# ---------
+# VARIABLES
 
 # attack variables
 var is_attacking: bool = false
 var can_attack: bool = true
 
-# -------------------------
-# Movement and Player Logic
-# -------------------------
+# MOVEMENT AND PLAYER LOGIC
 
 func _physics_process(delta: float) -> void:
 	
@@ -49,6 +43,8 @@ func _physics_process(delta: float) -> void:
 	# limit the position since i removed the collisions
 	position.x = clampf(position.x, POSITION_LIMIT_L, POSITION_LIMIT_R)
 	
+	# see if it is attacking - and accordingly add score, free the 
+	# object, or end the game
 	if is_attacking and $AttackRayCast.is_colliding():
 		var target: Node = $AttackRayCast.get_collider()
 		if target:
@@ -65,16 +61,15 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("Attack") and can_attack:
 		attack()
 
-# ------------
-# Attack Logic
-# ------------ 
+
+# ATTACK LOGIC
 
 func attack() -> void:
 	
 	can_attack = false
 	is_attacking = true
 	$AnimatedSprite2D.play("attack")
-	Global.attack_started.emit()
+	Global.attack_started.emit() # for the HUD Attack Meter
 	
 	# Player attacks for ATTACK_DURATION
 	await get_tree().create_timer(Global.ATTACK_DURATION).timeout
@@ -85,9 +80,7 @@ func attack() -> void:
 	await get_tree().create_timer(Global.ATTACK_COOLDOWN).timeout
 	can_attack = true
 
-# -----------
-# Death logic
-# -----------
+# DEATH LOGIC
 func die() -> void:
 	Global.game_over()
 	get_tree().change_scene_to_file.call_deferred("res://Scenes/end_screen.tscn")
